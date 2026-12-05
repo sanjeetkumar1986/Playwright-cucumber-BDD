@@ -1,13 +1,13 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
 "As a Flipkart user
-  I want to search for Vivo mobile phones
-  So that I can view relevant products and their specifications","6393","Search for various Vivo mobile models and verify search results","","2026-11-28","passed","2026-11-28","","","",""
-"As a Flipkart user
-  I want to search for Vivo mobile phones
-  So that I can view relevant products and their specifications","5231","Search for various Vivo mobile models and verify search results","","2026-11-28","passed","2026-11-28","","","",""
+  I want to search for Samsung mobile phones
+  So that I can view relevant products and their specifications","6135","Search for various Samsung mobile models and verify search results","","2026-12-05","passed","2026-12-05","","","",""
 "As a Flipkart user
   I want to search for Samsung mobile phones
-  So that I can view relevant products and their specifications","5603","Search for various Samsung mobile models and verify search results","","2026-11-28","passed","2026-11-28","","","",""
+  So that I can view relevant products and their specifications","6459","Search for various Samsung mobile models and verify search results","","2026-12-05","passed","2026-12-05","","","",""
 "As a Flipkart user
-  I want to search for Samsung mobile phones
-  So that I can view relevant products and their specifications","5590","Search for various Samsung mobile models and verify search results","","2026-11-28","passed","2026-11-28","","","",""
+  I want to search for Vivo mobile phones
+  So that I can view relevant products and their specifications","6177","Search for various Vivo mobile models and verify search results","","2026-12-05","passed","2026-12-05","","","",""
+"As a Flipkart user
+  I want to search for Vivo mobile phones
+  So that I can view relevant products and their specifications","5900","Search for various Vivo mobile models and verify search results","","2026-12-05","passed","2026-12-05","","","",""
