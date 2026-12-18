@@ -1,13 +1,13 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
 "As a Flipkart user
   I want to search for Samsung mobile phones
-  So that I can view relevant products and their specifications","5808","Search for various Samsung mobile models and verify search results","","2026-12-12","passed","2026-12-12","","","",""
+  So that I can view relevant products and their specifications","5673","Search for various Samsung mobile models and verify search results","","2026-12-18","passed","2026-12-18","","","",""
+"As a Flipkart user
+  I want to search for Vivo mobile phones
+  So that I can view relevant products and their specifications","4880","Search for various Vivo mobile models and verify search results","","2026-12-18","passed","2026-12-18","","","",""
+"As a Flipkart user
+  I want to search for Vivo mobile phones
+  So that I can view relevant products and their specifications","4900","Search for various Vivo mobile models and verify search results","","2026-12-18","passed","2026-12-18","","","",""
 "As a Flipkart user
   I want to search for Samsung mobile phones
-  So that I can view relevant products and their specifications","5724","Search for various Samsung mobile models and verify search results","","2026-12-12","passed","2026-12-12","","","",""
-"As a Flipkart user
-  I want to search for Vivo mobile phones
-  So that I can view relevant products and their specifications","5152","Search for various Vivo mobile models and verify search results","","2026-12-12","passed","2026-12-12","","","",""
-"As a Flipkart user
-  I want to search for Vivo mobile phones
-  So that I can view relevant products and their specifications","5357","Search for various Vivo mobile models and verify search results","","2026-12-12","failed","2026-12-12","","","",""
+  So that I can view relevant products and their specifications","6352","Search for various Samsung mobile models and verify search results","","2026-12-18","passed","2026-12-18","","","",""
